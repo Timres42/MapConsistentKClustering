@@ -1,0 +1,8 @@
+# Python packages for the experiment setup, the data loaders and the plot scripts.
+# Tested versions (Python 3.14):
+numpy==2.5.3
+pandas==3.0.6
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+openpyxl==3.1.5
