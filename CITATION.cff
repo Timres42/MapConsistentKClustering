@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper listed under preferred-citation."
+title: "Map-Consistent k-Clustering: code for the experiments"
+type: software
+abstract: >-
+  Implementation of FORM, a (β+2)-approximation algorithm for Map-Consistent
+  k-Median, together with the FID algorithm, exact ILP solvers and the scripts
+  that reproduce the experiments, tables and figures of the paper
+  Map-Consistent k-Clustering.
+authors:
+  - given-names: Ameet
+    family-names: Gadekar
+    orcid: "https://orcid.org/0009-0004-8040-9881"
+    affiliation: "Indian Institute of Technology Dharwad"
+  - given-names: Aristides
+    family-names: Gionis
+    orcid: "https://orcid.org/0000-0002-5211-112X"
+    affiliation: "KTH Royal Institute of Technology"
+  - given-names: Thibault
+    family-names: Marette
+    orcid: "https://orcid.org/0000-0003-4090-7283"
+    affiliation: "KTH Royal Institute of Technology"
+  - given-names: Fabien
+    family-names: Nießen
+    orcid: "https://orcid.org/0009-0007-0906-7593"
+    affiliation: "KTH Royal Institute of Technology"
+repository-code: "https://github.com/Timres42/MapConsistentKClustering"
+license: MIT
+version: "1.0.1"
+date-released: "2026-12-20"
+keywords:
+  - clustering
+  - k-median
+  - consistent clustering
+  - approximation algorithms
+  - evolving data
+preferred-citation:
+  type: conference-paper
+  title: "Map-Consistent k-Clustering"
+  authors:
+    - given-names: Ameet
+      family-names: Gadekar
+      orcid: "https://orcid.org/0009-0004-8040-9881"
+    - given-names: Aristides
+      family-names: Gionis
+      orcid: "https://orcid.org/0000-0002-5211-112X"
+    - given-names: Thibault
+      family-names: Marette
+      orcid: "https://orcid.org/0000-0003-4090-7283"
+    - given-names: Fabien
+      family-names: Nießen
+      orcid: "https://orcid.org/0009-0007-0906-7593"
+  conference:
+    name: "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2027)"
+  year: 2027
